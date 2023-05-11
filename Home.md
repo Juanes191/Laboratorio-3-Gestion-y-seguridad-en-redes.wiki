@@ -1,13 +1,13 @@
-Welcome to the Laboratorio-II_EIGRP_OSPF wiki!
+Welcome to the Laboratorio-3 wiki!
 
 ### By Juan Esteban Villalobos, Juan Sebastián Viracachá
 
 ## ARCHIVO 
 
-[SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/g/personal/juanvirsu_unisabana_edu_co/ESLBejdZqzFGkFdC2abhFqQBxk6ea2VNTAY_nMzB_RKPqg?e=1UV8JG)
+[SOLUCIÓN PACKET TRACER]("Link One drive solucion packet tracer")
 
 ## VIDEO 
-[VIDEO SOLUCIÓN](https://unisabanaedu-my.sharepoint.com/:f:/g/personal/juanvirsu_unisabana_edu_co/EthAaqBEJDBIqWPi3CBlFlYBbfZOaPPXeV9PIZ6NWCJp6w?e=sKHrIg)
+[VIDEO SOLUCIÓN]("Link video explicacion")
 
 # Procedimiento
 

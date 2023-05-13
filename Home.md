@@ -4,10 +4,13 @@ Welcome to the Laboratorio 3 wiki!
 
 ## ARCHIVO 
 
+
 [SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/g/personal/juanvirsu_unisabana_edu_co/ESLBejdZqzFGkFdC2abhFqQBxk6ea2VNTAY_nMzB_RKPqg?e=1UV8JG)
+
 
 ## VIDEO 
 [VIDEO SOLUCIÓN](https://unisabanaedu-my.sharepoint.com/:f:/g/personal/juanvirsu_unisabana_edu_co/EthAaqBEJDBIqWPi3CBlFlYBbfZOaPPXeV9PIZ6NWCJp6w?e=sKHrIg)
+
 
 # Procedimiento
 
@@ -47,7 +50,9 @@ Mantuvimos la configuración básica de los switches y router Cisco que se sigui
 
 ## * Validacion servicio SNMP desde difrenetes PCs: 
 
+
 # Análisis y Resultados
+
 
 **Conexión a la Pagina web**
 
@@ -92,7 +97,9 @@ Debido a que no teníamos a nuestra disposición el uso de un servidor DHCP el c
 
 De igual forma, se implemento Tunneling (o encapsulación), la cual es una técnica utilizada en redes de computadoras para enviar paquetes de datos de un protocolo dentro de otro protocolo. El objetivo principal del tunneling es permitir que los paquetes de datos viajen a través de una red que no es compatible con el protocolo original de los datos, en nuestro caso son datos o paquetes de una red IPv6 a una Red IPv4, configuramos un tunnel a traves de los routers ISP COL Y ISP MAD.
 
+
 # Configuraciones
+
 
 ## Dispositivos Zona DMZ:
 
@@ -128,7 +135,9 @@ De igual forma, se implemento Tunneling (o encapsulación), la cual es una técn
 
 [R2_ESP.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470202/R2_ESP.txt)
 
+
 # Conclusiones
+
 
 La práctica de laboratorio brindó una oportunidad invaluable para aplicar los conocimientos adquiridos en clase y llevarlos a la práctica, en particular en lo que respecta a los protocolos de direccionamiento OSPF y EIGRP para IPv4 y IPv6. Al trabajar con dispositivos de red, también se pudo reforzar habilidades y conocimientos en la configuración y el uso de comandos de red.
 
@@ -138,12 +147,17 @@ Esta experiencia práctica no solo nos permitió consolidar y ampliar nuestros c
 
 Además de los beneficios mencionados anteriormente, esta práctica de laboratorio también brinda una valiosa oportunidad para identificar áreas de mejora y aprendizaje para futuros laboratorios y prácticas. En particular, el problema de conexión a la página web desde la red INTRANET MAD puede servir como una lección para mejorar la solución de problemas y la capacidad de resolución de problemas en entornos de red. Es importante tomar en cuenta las dificultades encontradas en esta práctica para poder estar mejor preparados en futuras situaciones. La reflexión y la autoevaluación después de cada práctica pueden ayudar a mejorar la comprensión y habilidades técnicas, y por ende maximizar los resultados y beneficios en cada laboratorio o práctica en el futuro.
 
+
 # Desafíos
+
+
 A la hora de realizar la configuración de las red de router en INTERNET IPv6, se tuvo que revisar y analizar como configurar correctamente y elegir que Protocolos de Direccionamiento se debía usar en los distintos routers.
 
 Al realizar la parte de MAD en la topología de red enfrentarnos otra vez a la configuración de las VLANs y la conexión inter-VLANs la cual nos dio muchos problemas el laboratorio pasado, ya que no logramos dar esta comunicación entre distintas VLANs lo cual al volver a retomar en este laboratorio realizando un mejor análisis y realizando las configuraciones pertinentes al Router, los 2 Switch y al Multilayer Switch logramos crear esta conexión.
 
+
 # Acta de Reunión
+
 
 ‌31 de marzo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para revisar el trabajo y plantear el trabajo, se decidió que buscaríamos información referente al Laboratorio.
 
@@ -157,7 +171,10 @@ Al realizar la parte de MAD en la topología de red enfrentarnos otra vez a la c
 ### **Juan Sebastian Viracacha:** Video y Wiki
 ## Cabe resaltar que se hizo el trabajo totalmente juntos y en el mismo momento.
 
+
 # Referencias
+
+
 [1] Cisco Systems, Inc. (2011). IPv6 Address Types. Cisco Press. https://www.ciscopress.com/articles/article.asp?p=3004580&seqNum=5
 
 [2] Juan M. Aranda. Cisco Switch - Basic configuration. Slides

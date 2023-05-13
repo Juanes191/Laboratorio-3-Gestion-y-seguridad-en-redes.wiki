@@ -32,8 +32,14 @@ Mantuvimos la configuración básica de los switches y router Cisco que se sigui
 ## * ¿Para el soporte de comunicacion segura entre intranets que servicio se configuro?
 ## Se configuro el servicio de EIGRP y OSP
 
-
 ## * Validacion configuraciones y funcionamiento en la comunicacion entre intranets
+## En la primera imagen se ve el correcto funcioanmiento de la comunicacion de la intranet MAD a BOG:
+
+![Validacion Comunicacion Intranet BOG a MAD](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/dde6e635-9a75-4afd-a852-c3a611044dc9)
+
+## En la segunda imagen se ve el correcto funcioanmiento de la comunicacion de la intranet BOG a MAD:
+
+![Validacion Comunicacion Intranet  MAD A BOG](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/73a66742-c483-4973-8b5d-11f47b2ac393)
 
 ## * Validacion conectividad entre PCs en cada intranet
 

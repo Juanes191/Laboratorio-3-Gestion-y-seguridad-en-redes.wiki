@@ -28,6 +28,8 @@ Mantuvimos la configuración básica de los switches y router Cisco que se sigui
 
 ## * Validacion configuraciones y funcionamiento en la comunicacion entre intranets
 
+## * Validacion conectividad entre PCs en cada intranet
+
 ### Conexión Misma VLAN en INTRANET BOG
 
 ![image](https://user-images.githubusercontent.com/94433515/229946277-abce087e-a145-4ec0-bf92-806687341f54.png)
@@ -43,8 +45,6 @@ Mantuvimos la configuración básica de los switches y router Cisco que se sigui
 ### -Conexión INTER-VLANS en INTRANET MAD
 
 ![image](https://user-images.githubusercontent.com/94433515/229946757-c55330bb-cc41-4261-82eb-354ad051924a.png)
-
-## * Validacion conectividad ebtre PCs en cada intranet
 
 ## * Validacion ACLs configuradas en las intranets para permitir o denegar la pagina web en el servidor DMZ
 

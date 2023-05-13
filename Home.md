@@ -1,13 +1,13 @@
-Welcome to the Laboratorio-3 wiki!
+Welcome to the Laboratorio 3 wiki!
 
 ### By Juan Esteban Villalobos, Juan Sebastián Viracachá
 
 ## ARCHIVO 
 
-[SOLUCIÓN PACKET TRACER]("Link One drive solucion packet tracer")
+[SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/g/personal/juanvirsu_unisabana_edu_co/ESLBejdZqzFGkFdC2abhFqQBxk6ea2VNTAY_nMzB_RKPqg?e=1UV8JG)
 
 ## VIDEO 
-[VIDEO SOLUCIÓN]("Link video explicacion")
+[VIDEO SOLUCIÓN](https://unisabanaedu-my.sharepoint.com/:f:/g/personal/juanvirsu_unisabana_edu_co/EthAaqBEJDBIqWPi3CBlFlYBbfZOaPPXeV9PIZ6NWCJp6w?e=sKHrIg)
 
 # Procedimiento
 
@@ -108,13 +108,27 @@ De igual forma, se implemento Tunneling (o encapsulación), la cual es una técn
 
 # Conclusiones
 
+La práctica de laboratorio brindó una oportunidad invaluable para aplicar los conocimientos adquiridos en clase y llevarlos a la práctica, en particular en lo que respecta a los protocolos de direccionamiento OSPF y EIGRP para IPv4 y IPv6. Al trabajar con dispositivos de red, también se pudo reforzar habilidades y conocimientos en la configuración y el uso de comandos de red.
+
+Durante la práctica, se enfrentaron varios desafíos, que se abordaron y resolvieron de manera efectiva, lo que permitió mejorar aún más la comprensión de los conceptos teóricos. Sin embargo, la conexión a la página web desde la red INTRANET MAD sigue siendo un problema que aún no ha sido resuelto, y se requerirá de un esfuerzo adicional para encontrar una solución.
+
+Esta experiencia práctica no solo nos permitió consolidar y ampliar nuestros conocimientos en el campo de la redes de computadoras, sino que también nos brindó la oportunidad de trabajar en equipo, colaborar y resolver problemas en un entorno realista. Este tipo de práctica es esencial para prepararnos adecuadamente para el mundo laboral y para enfrentar los desafíos de una industria en constante evolución y cambio. En resumen, la práctica de laboratorio fue una experiencia valiosa e importante para nuestro desarrollo profesional.
+
+Además de los beneficios mencionados anteriormente, esta práctica de laboratorio también brinda una valiosa oportunidad para identificar áreas de mejora y aprendizaje para futuros laboratorios y prácticas. En particular, el problema de conexión a la página web desde la red INTRANET MAD puede servir como una lección para mejorar la solución de problemas y la capacidad de resolución de problemas en entornos de red. Es importante tomar en cuenta las dificultades encontradas en esta práctica para poder estar mejor preparados en futuras situaciones. La reflexión y la autoevaluación después de cada práctica pueden ayudar a mejorar la comprensión y habilidades técnicas, y por ende maximizar los resultados y beneficios en cada laboratorio o práctica en el futuro.
 
 # Desafíos
+A la hora de realizar la configuración de las red de router en INTERNET IPv6, se tuvo que revisar y analizar como configurar correctamente y elegir que Protocolos de Direccionamiento se debía usar en los distintos routers.
 
+Al realizar la parte de MAD en la topología de red enfrentarnos otra vez a la configuración de las VLANs y la conexión inter-VLANs la cual nos dio muchos problemas el laboratorio pasado, ya que no logramos dar esta comunicación entre distintas VLANs lo cual al volver a retomar en este laboratorio realizando un mejor análisis y realizando las configuraciones pertinentes al Router, los 2 Switch y al Multilayer Switch logramos crear esta conexión.
 
 # Acta de Reunión
 
-‌
+‌31 de marzo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para revisar el trabajo y plantear el trabajo, se decidió que buscaríamos información referente al Laboratorio.
+
+2 de abril de 2023: Se reunieron Juan Esteban Y Juan Sebastian para avanzar en una reunión para realizar en el archivo Cisco Packet Tracer, se avanzó en la configuración de la INTRANET MAD incluyendo R2_MAD.
+
+4 y 5 de abril de 2023: Se reunieron Juan Esteban Y Juan Sebastian para avanzar en una reunión para finalizar en el archivo Cisco Packet Tracer, se avanzó en la configuración de la INTERNET, realizar el video y su respectiva wiki.
+
 ## Roles ##
 
 ### **Juan Esteban Villalobos:** Documento Packet Tracer

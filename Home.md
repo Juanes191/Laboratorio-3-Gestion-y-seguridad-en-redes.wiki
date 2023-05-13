@@ -81,7 +81,7 @@ En las siguientes imágenes se puede ver la validación de la configuración de 
 
 ![ACLs Intranet MAD](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/13537260-c850-49d2-98f2-38f5d3f23bfe)
 
-## * Validacion servicio SNMP desde diferentes PCs: 
+## * Validacion servicio SNMP desde diferentes PCs pertenecientes a distintas VLANs e Intarnets: 
 
 
 # Análisis y Resultados

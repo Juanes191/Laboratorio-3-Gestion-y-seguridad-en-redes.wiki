@@ -179,25 +179,30 @@ Además de los beneficios mencionados anteriormente, esta práctica de laborator
 # Desafíos
 
 
-A la hora de realizar la configuración de las red de router en INTERNET IPv6, se tuvo que revisar y analizar como configurar correctamente y elegir que Protocolos de Direccionamiento se debía usar en los distintos routers.
+Al momento de realizar la configuracion de IPSec tuvimos muchos incoveninetes ya que al indagar al respecto de como lograr configurar dicho protocolo no nos funcionaba esto lo pueden apreciar en la siguiente imagen donde se puede apreciar quetratabamos de implementar un comando para configurarlo y no nos aceptaba y decia que era un coamndo inavlido.
 
-Al realizar la parte de MAD en la topología de red enfrentarnos otra vez a la configuración de las VLANs y la conexión inter-VLANs la cual nos dio muchos problemas el laboratorio pasado, ya que no logramos dar esta comunicación entre distintas VLANs lo cual al volver a retomar en este laboratorio realizando un mejor análisis y realizando las configuraciones pertinentes al Router, los 2 Switch y al Multilayer Switch logramos crear esta conexión.
+![Desafio LAB 3 Redes](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/795e9d02-16b8-4c12-a40a-54d2ee4d78ee)
+
+Ademas del desafio previamente mencionado el iniciar con la topologia de red del laboratorio anterior sin estra totalemnte cofigurada de la manera adecuada ya que no lo logramos hacer en la entrega pasada nos paso factura en gasto de timepo ya que teniamos que revisar que configuraciones estaban mal o no funcionaban y que faltaba patra asi poder dar inicio con las configuraciones y peticiones de este nuevo laboratorio por lo que nos dificulto bastante el poder dar solucion a este tercer laboratorio.
 
 
 # Acta de Reunión
 
 
-‌31 de marzo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para revisar el trabajo y plantear el trabajo, se decidió que buscaríamos información referente al Laboratorio.
+‌5 de mayo 2023: Se reunieron Juan Esteban Y Juan Sebastian para revisar el trabajo y plantear el trabajo, donde decidimos trabajar de manera independiente para poder encontrar las fallas y faltas en las configuraciones del laboratorio anterior.
 
-2 de abril de 2023: Se reunieron Juan Esteban Y Juan Sebastian para avanzar en una reunión para realizar en el archivo Cisco Packet Tracer, se avanzó en la configuración de la INTRANET MAD incluyendo R2_MAD.
+7 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para avisar y poder comenzar a dar solucion a las disferentes configuraciones en las que teniamos las respectivas fallas o problemas.
 
-4 y 5 de abril de 2023: Se reunieron Juan Esteban Y Juan Sebastian para avanzar en una reunión para finalizar en el archivo Cisco Packet Tracer, se avanzó en la configuración de la INTERNET, realizar el video y su respectiva wiki.
+8 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para dar inicio a lo pedido con respecto al laboratorio 3 ya teniendo solucionado los problemas de configuracion de laboratorio pasado.
+
+12 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para tratar de solucionar un problema que se nos genero al tratar de configurar el protocolo de red IPSec.
+
+13 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para realizar el video y su respectiva wiki e igualmente dar solucion al problema con IPSec.
 
 ## Roles ##
 
-### **Juan Esteban Villalobos:** Documento Packet Tracer
-### **Juan Sebastian Viracacha:** Video y Wiki
-## Cabe resaltar que se hizo el trabajo totalmente juntos y en el mismo momento.
+### **Juan Esteban Villalobos Clavijo:** Documento Packet Tracer Wiki
+### **Juan Sebastian Viracacha Suarez:** Documento Packet Tracer Video
 
 
 # Referencias

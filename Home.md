@@ -207,3 +207,5 @@ Al realizar la parte de MAD en la topología de red enfrentarnos otra vez a la c
 
 [2] Juan M. Aranda. Cisco Switch - Basic configuration. Slides
 
+[3] Lifeder, "Protocolos de Comunicación: Qué son, tipos y ejemplos," Lifeder. [Online]. Available: https://www.lifeder.com/protocolos-de-comunicacion/.
+

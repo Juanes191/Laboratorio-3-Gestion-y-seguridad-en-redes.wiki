@@ -23,7 +23,7 @@ Mantuvimos la configuración básica de los switches y router Cisco que se sigui
 ![image](https://user-images.githubusercontent.com/94433515/230006986-f143a37b-aee9-4fe2-a48d-7d992d912236.png)
 
 ## * ¿Que servicio se configuro para denegar el uso de SNMP a las demas VLANs?
-## Se configuro el sercicio de ACLs en ambos routers de ambas intranets para denegarle el servicio SNMP en las respectivas VLANs como se puede ver en las siguientes imagenes:
+## Se configuro el servicio de ACLs en ambos routers de ambas intranets para denegarle el servicio SNMP en las respectivas VLANs como se puede ver en las siguientes imagenes:
 
 ![ACLs Intranet BOG SNMP Deny](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/0f0921b3-d10e-43d4-991a-08757dbbdd87)
 

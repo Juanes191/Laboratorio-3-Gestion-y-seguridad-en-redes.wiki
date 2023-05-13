@@ -84,11 +84,11 @@ De igual forma, se implemento Tunneling (o encapsulación), la cual es una técn
 
 # Configuraciones
 
-Dispositivos Zona DMZ
+## Dispositivos Zona DMZ:
 
 [SW_DMZ.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470172/SW_DMZ.txt)
 
-Dispositivos Zona Intranet BOG
+## Dispositivos Zona Intranet BOG:
 
 [SW1_Intranet.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470173/SW1_Intranet.txt)
 
@@ -96,7 +96,7 @@ Dispositivos Zona Intranet BOG
 
 [SW3_Intranet.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470176/SW3_Intranet.txt)
 
-Dispositivos Zona Intranet MAD
+## Dispositivos Zona Intranet MAD:
 
 [SW_MultiLayer.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470177/SW_MultiLayer.txt)
 
@@ -104,8 +104,19 @@ Dispositivos Zona Intranet MAD
 
 [SW6_Intranet.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470180/SW6_Intranet.txt)
 
-Dispositivos Zona Internet & Routers
+## Dispositivos Zona Internet & Routers:
 
+[R1_BOG.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470195/R1_BOG.txt)
+
+[ISP_BOG.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470196/ISP_BOG.txt)
+
+[ISP_FL.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470199/ISP_FL.txt)
+
+[ISP_NET.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470200/ISP_NET.txt)
+
+[ISP_ESP.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470201/ISP_ESP.txt)
+
+[R2_ESP.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470202/R2_ESP.txt)
 
 # Conclusiones
 

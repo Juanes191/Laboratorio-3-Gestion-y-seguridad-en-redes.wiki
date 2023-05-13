@@ -23,16 +23,26 @@ Mantuvimos la configuración básica de los switches y router Cisco que se sigui
 ![image](https://user-images.githubusercontent.com/94433515/230006986-f143a37b-aee9-4fe2-a48d-7d992d912236.png)
 
 ## * ¿Que servicio se configuro para denegar el uso de SNMP a las demas VLANs?
-## Se configuro el servicio de ACLs en ambos routers de ambas intranets para denegarle el servicio SNMP en las respectivas VLANs como se puede ver en las siguientes imagenes:
 
-En general el usop de ACLs se da como practica para  la gestion de redes ya que con estas tenemos la psoibilidad de aumentar la seguridad y controlar el acceso a los recursos de la red, por lo que denegamos el acceso a el servicio SNMP con ACLs para uno, mejorar la seguridad en la red y tambien evitar posibles amenazas de seguridad
+Se configuro el servicio de ACLs en ambos routers de ambas intranets para denegarle el servicio SNMP en las respectivas VLANs como se puede ver en las siguientes imagenes:
+
+En general el uso de ACLs se da como practica para  la gestion de redes ya que con estas tenemos la psoibilidad de aumentar la seguridad y controlar el acceso a los recursos de la red, por lo que denegamos el acceso a el servicio SNMP con ACLs para uno, mejorar la seguridad en la red y tambien evitar posibles amenazas de seguridad.
 
 ![ACLs Intranet BOG SNMP Deny](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/0f0921b3-d10e-43d4-991a-08757dbbdd87)
 
 ![ACLs Intranet MAD SNMP Deny](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/917f202e-9125-49c2-ac8e-2334ab4a607a)
 
 ## * ¿Para el soporte de comunicacion segura entre intranets que servicio se configuro?
-## Se configuro el servicio de EIGRP y OSP
+
+Se utilizaron distintos servicios de red para poder mantener una comunicacion segura en nuestra tpologia de red entre intranets lo cuales fueron: EIGRP, OSPF, SNMP, TCP y IP. Ya que cada uno segun sus respectivas funcionalidades nos generaban cierto grado de seguridad en la comunicacion de la red.
+
+EIGRP & OSPF: Ya que ambos protocolos nos ofrecen la autenticacion que tienen de autenticacion de clave compartida para garantizar que solo los dispositivos  autorizados puedan participar en el enrutamiento.
+
+SNMP: Ya que utiliza autenticación y encriptación para garantizar que solo los dispositivos autorizados puedan acceder y manipular la información de la red. Además, SNMP permite definir alertas de seguridad y eventos de gestión de red para detectar y responder rápidamente a posibles amenazas de seguridad.
+
+TCP: Ya que tiene la funcioanlidad de usar números de secuencia y de confirmación para garantizar que los paquetes se entreguen correctamente y en orden ademas de técnicas de control de congestión para evitar la sobrecarga de la red y mejorar la seguridad y el rendimiento de la red.
+
+IP: Debido a que hace uso de encabezados de paquetes para identificar la fuente y el destino de los paquetes y para enrutarlos correctamente en la red.
 
 ## * Validacion configuraciones y funcionamiento en la comunicacion entre intranets
 ## En la primera imagen se ve el correcto funcioanmiento de la comunicacion de la intranet MAD a BOG:

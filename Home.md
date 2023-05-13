@@ -137,8 +137,7 @@ De igual forma, se implemento Tunneling (o encapsulación), la cual es una técn
 
 [ISP_ESP.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470201/ISP_ESP.txt)
 
-[R2_ESP.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470202/R2_ESP.txt)
-
+[R2_ESP.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470371/R2_ESP.txt)
 
 # Conclusiones
 

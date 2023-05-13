@@ -29,7 +29,7 @@ Mantuvimos la configuración básica de los switches y router Cisco que se sigui
 
 ![ACLs Intranet MAD SNMP Deny](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/917f202e-9125-49c2-ac8e-2334ab4a607a)
 
-## * ¿Para el soporte de comunicacion segura entre intranets que sercicio se configuro?
+## * ¿Para el soporte de comunicacion segura entre intranets que servicio se configuro?
 
 ## * Validacion configuraciones y funcionamiento en la comunicacion entre intranets
 

@@ -84,27 +84,28 @@ De igual forma, se implemento Tunneling (o encapsulación), la cual es una técn
 
 # Configuraciones
 
-[SW_DMZ.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153657/SW_DMZ.txt)
+Dispositivos Zona DMZ
 
-[SW1_Infranet.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153621/SW1_Infranet.txt)
+[SW_DMZ.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470172/SW_DMZ.txt)
 
-[R1_BOG.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11156022/R1_BOG.txt)
+Dispositivos Zona Intranet BOG
 
-[ISP_ESP.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11155982/ISP_ESP.txt)
+[SW1_Intranet.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470173/SW1_Intranet.txt)
 
-[ISP_NET.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11155995/ISP_NET.txt)
+[SW2_Intranet.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470175/SW2_Intranet.txt)
 
-[ISP_FL.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11156013/ISP_FL.txt)
+[SW3_Intranet.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470176/SW3_Intranet.txt)
 
-[ISP_BOG.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11156007/ISP_BOG.txt)
+Dispositivos Zona Intranet MAD
 
-[R2_ESP.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11155978/R2_ESP.txt)
+[SW_MultiLayer.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470177/SW_MultiLayer.txt)
 
-[SW5_Intranet.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153972/SW5_Intranet.txt)
+[SW5_Intranet.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470179/SW5_Intranet.txt)
 
-[SW6_Intranet.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153977/SW6_Intranet.txt)
+[SW6_Intranet.txt](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/files/11470180/SW6_Intranet.txt)
 
-[SW_MultiLayer.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153979/SW_MultiLayer.txt)
+Dispositivos Zona Internet & Routers
+
 
 # Conclusiones
 

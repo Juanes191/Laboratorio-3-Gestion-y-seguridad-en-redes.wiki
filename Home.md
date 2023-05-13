@@ -20,24 +20,38 @@ Mantuvimos la configuración básica de los switches y router Cisco que se sigui
 
 ![image](https://user-images.githubusercontent.com/94433515/230006986-f143a37b-aee9-4fe2-a48d-7d992d912236.png)
 
+¿Que servicio se configuro para denegar el uso de SNMP a las demas VLANs?
 
-# Análisis y Resultados
+¿Para el soporte de comunicacion segura entre intranets que sercicio se configuro?
 
-**Conexión Misma VLAN en INTRANET BOG**
+Validacion configuraciones y funcionamiento en la comunicacion entre intranets
+
+
+### Conexión Misma VLAN en INTRANET BOG
 
 ![image](https://user-images.githubusercontent.com/94433515/229946277-abce087e-a145-4ec0-bf92-806687341f54.png)
 
-**Conexión INTER-VLANS en INTRANET BOG**
+### Conexión INTER-VLANS en INTRANET BOG
 
 ![image](https://user-images.githubusercontent.com/94433515/229946426-7d1a3cd1-ada7-4163-acaf-72ef674af79b.png)
 
-**Conexión Misma VLAN en INTRANET MAD**
+### Conexión Misma VLAN en INTRANET MAD
 
 ![image](https://user-images.githubusercontent.com/94433515/229946696-ef7e712a-c647-43e7-8b1f-d4d67a79e2f9.png)
 
-**Conexión INTER-VLANS en INTRANET MAD**
+### Conexión INTER-VLANS en INTRANET MAD
 
 ![image](https://user-images.githubusercontent.com/94433515/229946757-c55330bb-cc41-4261-82eb-354ad051924a.png)
+
+
+Validacion conectividad ebtre PCs en cada intranet
+
+Validacion ACLs configuradas en las intranets para permitir o denegar la pagina web en el servidor DMZ
+
+Validacion servicio SNMP desde difrenetes PCs: 
+
+
+# Análisis y Resultados
 
 **Conexión a la Pagina web**
 

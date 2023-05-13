@@ -14,7 +14,7 @@ Welcome to the Laboratorio 3 Wiki!
 
 Para la elaboración de este laboratorio se utilizó la topología de red empleada en el laboratorio 2 del segundo corte. Una vez montada la estructura, comenzamos a configurar el estándar SNMP para dar soporte de gestión de red en ambas intranet.
 
-![image](https://user-images.githubusercontent.com/94433515/230006529-f322bdc5-fe80-456a-8a72-ca84f2a7593b.png)
+![Tabla Direccionamiento Lab Final](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/e16d84b7-0989-4057-857c-418808a3d633)
 
 Mantuvimos la configuración básica de los switches y router Cisco que se siguió en el laboratorio pasado a partir de la tabla de direccionamiento por lo que no hubo cambios en este aspecto.
 

@@ -48,7 +48,7 @@ Mantuvimos la configuración básica de los switches y router Cisco que se sigui
 
 ## * Validacion ACLs configuradas en las intranets para permitir o denegar la pagina web en el servidor DMZ
 
-## * Validacion servicio SNMP desde difrenetes PCs: 
+## * Validacion servicio SNMP desde diferentes PCs: 
 
 
 # Análisis y Resultados

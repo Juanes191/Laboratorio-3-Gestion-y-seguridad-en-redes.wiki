@@ -19,11 +19,11 @@ Mantuvimos la configuración básica de los switches y router Cisco que se sigui
 
 ![image](https://user-images.githubusercontent.com/94433515/230006986-f143a37b-aee9-4fe2-a48d-7d992d912236.png)
 
-## ¿Que servicio se configuro para denegar el uso de SNMP a las demas VLANs?
+## * ¿Que servicio se configuro para denegar el uso de SNMP a las demas VLANs?
 
-## ¿Para el soporte de comunicacion segura entre intranets que sercicio se configuro?
+## * ¿Para el soporte de comunicacion segura entre intranets que sercicio se configuro?
 
-## Validacion configuraciones y funcionamiento en la comunicacion entre intranets
+## * Validacion configuraciones y funcionamiento en la comunicacion entre intranets
 
 ### Conexión Misma VLAN en INTRANET BOG
 
@@ -41,11 +41,11 @@ Mantuvimos la configuración básica de los switches y router Cisco que se sigui
 
 ![image](https://user-images.githubusercontent.com/94433515/229946757-c55330bb-cc41-4261-82eb-354ad051924a.png)
 
-## Validacion conectividad ebtre PCs en cada intranet
+## * Validacion conectividad ebtre PCs en cada intranet
 
-## Validacion ACLs configuradas en las intranets para permitir o denegar la pagina web en el servidor DMZ
+## * Validacion ACLs configuradas en las intranets para permitir o denegar la pagina web en el servidor DMZ
 
-## Validacion servicio SNMP desde difrenetes PCs: 
+## * Validacion servicio SNMP desde difrenetes PCs: 
 
 # Análisis y Resultados
 

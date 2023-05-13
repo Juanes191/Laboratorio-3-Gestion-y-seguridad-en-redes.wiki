@@ -42,6 +42,15 @@ TCP: Ya que tiene la funcionalidad de usar números de secuencia y de confirmaci
 
 IP: Debido a que hace uso de encabezados de paquetes para identificar la fuente y el destino de los paquetes y para enrutarlos correctamente en la red.
 
+En las siguientes imágenes se puede ver la validación de la configuración de estos protocolos o servicios dentro de los routers de nuestra topología de red:
+
+![Servicios Configurados Comunicacion Segura 1](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/1c3efeb7-0389-4cd9-a867-aaa5cce80a4c)
+
+![Servicios Configurados Comunicacion Segura 1 1](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/13532698-cd12-4243-ac4b-59934f53ced8)
+
+![Servicios Configurados Comunicacion Segura 1 2](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/83ed7035-2587-44c4-bba0-be4e0383a570)
+
+
 ## * Validación configuraciones y funcionamiento en la comunicación entre intranets
 
 ## En la primera imagen se ve el correcto funcionamiento de la comunicación de la intranet MAD a BOG:

@@ -1,12 +1,10 @@
-Welcome to the Laboratorio 3 wiki!
+Welcome to the Laboratorio 3 Wiki!
 
 ### By Juan Esteban Villalobos, Juan Sebastián Viracachá
 
 ## ARCHIVO 
 
-
 [SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/g/personal/juanvirsu_unisabana_edu_co/ESLBejdZqzFGkFdC2abhFqQBxk6ea2VNTAY_nMzB_RKPqg?e=1UV8JG)
-
 
 ## VIDEO 
 [VIDEO SOLUCIÓN](https://unisabanaedu-my.sharepoint.com/:f:/g/personal/juanvirsu_unisabana_edu_co/EthAaqBEJDBIqWPi3CBlFlYBbfZOaPPXeV9PIZ6NWCJp6w?e=sKHrIg)
@@ -14,46 +12,43 @@ Welcome to the Laboratorio 3 wiki!
 
 # Procedimiento
 
-Para la elaboración de este laboratorio se utilizó la topología de red empleada en el laboratorio 2 del segundo corte. Una vez montada la estructura, comenzamos a configurar el estandar SNMP para dar soporte de gestion de red en ambas intranet.
+Para la elaboración de este laboratorio se utilizó la topología de red empleada en el laboratorio 2 del segundo corte. Una vez montada la estructura, comenzamos a configurar el estándar SNMP para dar soporte de gestión de red en ambas intranet.
 
 ![image](https://user-images.githubusercontent.com/94433515/230006529-f322bdc5-fe80-456a-8a72-ca84f2a7593b.png)
 
-Mantuvimos la configuración básica de los switches y router Cisco que se siguio en el laboratorio pasado a partir de la tabla de direccionamniento por lo que no hubieron cambios en este aspecto. 
+Mantuvimos la configuración básica de los switches y router Cisco que se siguió en el laboratorio pasado a partir de la tabla de direccionamiento por lo que no hubo cambios en este aspecto.
 
 ![image](https://user-images.githubusercontent.com/94433515/230006986-f143a37b-aee9-4fe2-a48d-7d992d912236.png)
 
-## * ¿Que servicio se configuro para denegar el uso de SNMP a las demas VLANs?
+## * ¿Qué servicio se configuró para denegar el uso de SNMP a las demás VLANs?
 
-Se configuro el servicio de ACLs en ambos routers de ambas intranets para denegarle el servicio SNMP en las respectivas VLANs como se puede ver en las siguientes imagenes:
+Se configuró el servicio de ACLs en ambos routers de ambas intranets para denegarle el servicio SNMP en las respectivas VLANs como se puede ver en las siguientes imágenes:
 
-En general el uso de ACLs se da como practica para  la gestion de redes ya que con estas tenemos la psoibilidad de aumentar la seguridad y controlar el acceso a los recursos de la red, por lo que denegamos el acceso a el servicio SNMP con ACLs para uno, mejorar la seguridad en la red y tambien evitar posibles amenazas de seguridad.
+En general el uso de ACLs se da como practica para la gestión de redes, ya que con estas tenemos la posibilidad de aumentar la seguridad y controlar el acceso a los recursos de la red, por lo que denegamos el acceso al servicio SNMP con ACLs para uno, mejorar la seguridad en la red y también evitar posibles amenazas de seguridad.
 
 ![ACLs Intranet BOG SNMP Deny](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/0f0921b3-d10e-43d4-991a-08757dbbdd87)
 
 ![ACLs Intranet MAD SNMP Deny](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/917f202e-9125-49c2-ac8e-2334ab4a607a)
 
-## * ¿Para el soporte de comunicacion segura entre intranets que servicio se configuro?
+## * ¿Para el soporte de comunicación segura entre intranets que servicio se configuró?
 
-Se utilizaron distintos servicios de red para poder mantener una comunicacion segura en nuestra tpologia de red entre intranets lo cuales fueron: EIGRP, OSPF, SNMP, TCP y IP. Ya que cada uno segun sus respectivas funcionalidades nos generaban cierto grado de seguridad en la comunicacion de la red.
+Se utilizaron distintos servicios de red para poder mantener una comunicación segura en nuestra topología de red entre intranets lo cuales fueron: EIGRP, OSPF, SNMP, TCP e IP. Ya que cada uno según sus respectivas funcionalidades nos generaban cierto grado de seguridad en la comunicación de la red.
 
-EIGRP & OSPF: Ya que ambos protocolos nos ofrecen la autenticacion que tienen de autenticacion de clave compartida para garantizar que solo los dispositivos  autorizados puedan participar en el enrutamiento.
+EIGRP & OSPF: Ya que ambos protocolos nos ofrecen la autenticación que tienen de autenticación de clave compartida para garantizar que solo los dispositivos autorizados puedan participar en el enrutamiento.
 
 SNMP: Ya que utiliza autenticación y encriptación para garantizar que solo los dispositivos autorizados puedan acceder y manipular la información de la red. Además, SNMP permite definir alertas de seguridad y eventos de gestión de red para detectar y responder rápidamente a posibles amenazas de seguridad.
 
-TCP: Ya que tiene la funcioanlidad de usar números de secuencia y de confirmación para garantizar que los paquetes se entreguen correctamente y en orden ademas de técnicas de control de congestión para evitar la sobrecarga de la red y mejorar la seguridad y el rendimiento de la red.
+TCP: Ya que tiene la funcionalidad de usar números de secuencia y de confirmación para garantizar que los paquetes se entreguen correctamente y en orden además de técnicas de control de congestión para evitar la sobrecarga de la red y mejorar la seguridad y el rendimiento de la red.
 
 IP: Debido a que hace uso de encabezados de paquetes para identificar la fuente y el destino de los paquetes y para enrutarlos correctamente en la red.
 
-## * Validacion configuraciones y funcionamiento en la comunicacion entre intranets
-## En la primera imagen se ve el correcto funcioanmiento de la comunicacion de la intranet MAD a BOG:
+## * Validación configuraciones y funcionamiento en la comunicación entre intranets
 
-![Validacion Comunicacion Intranet BOG a MAD](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/dde6e635-9a75-4afd-a852-c3a611044dc9)
-
-## En la segunda imagen se ve el correcto funcioanmiento de la comunicacion de la intranet BOG a MAD:
+## En la primera imagen se ve el correcto funcionamiento de la comunicación de la intranet MAD a BOG:
 
 ![Validacion Comunicacion Intranet  MAD A BOG](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/73a66742-c483-4973-8b5d-11f47b2ac393)
 
-## * Validacion conectividad entre PCs en cada intranet
+## * Validación conectividad entre PCs en cada intranet
 
 ### Conexión Misma VLAN en INTRANET BOG
 
@@ -167,37 +162,30 @@ De igual forma, se implemento Tunneling (o encapsulación), la cual es una técn
 # Conclusiones
 
 
-La práctica de laboratorio brindó una oportunidad invaluable para aplicar los conocimientos adquiridos en clase y llevarlos a la práctica, en particular en lo que respecta a los protocolos de direccionamiento OSPF y EIGRP para IPv4 y IPv6. Al trabajar con dispositivos de red, también se pudo reforzar habilidades y conocimientos en la configuración y el uso de comandos de red.
 
-Durante la práctica, se enfrentaron varios desafíos, que se abordaron y resolvieron de manera efectiva, lo que permitió mejorar aún más la comprensión de los conceptos teóricos. Sin embargo, la conexión a la página web desde la red INTRANET MAD sigue siendo un problema que aún no ha sido resuelto, y se requerirá de un esfuerzo adicional para encontrar una solución.
-
-Esta experiencia práctica no solo nos permitió consolidar y ampliar nuestros conocimientos en el campo de la redes de computadoras, sino que también nos brindó la oportunidad de trabajar en equipo, colaborar y resolver problemas en un entorno realista. Este tipo de práctica es esencial para prepararnos adecuadamente para el mundo laboral y para enfrentar los desafíos de una industria en constante evolución y cambio. En resumen, la práctica de laboratorio fue una experiencia valiosa e importante para nuestro desarrollo profesional.
-
-Además de los beneficios mencionados anteriormente, esta práctica de laboratorio también brinda una valiosa oportunidad para identificar áreas de mejora y aprendizaje para futuros laboratorios y prácticas. En particular, el problema de conexión a la página web desde la red INTRANET MAD puede servir como una lección para mejorar la solución de problemas y la capacidad de resolución de problemas en entornos de red. Es importante tomar en cuenta las dificultades encontradas en esta práctica para poder estar mejor preparados en futuras situaciones. La reflexión y la autoevaluación después de cada práctica pueden ayudar a mejorar la comprensión y habilidades técnicas, y por ende maximizar los resultados y beneficios en cada laboratorio o práctica en el futuro.
 
 
 # Desafíos
 
-
-Al momento de realizar la configuracion de IPSec tuvimos muchos incoveninetes ya que al indagar al respecto de como lograr configurar dicho protocolo no nos funcionaba esto lo pueden apreciar en la siguiente imagen donde se puede apreciar quetratabamos de implementar un comando para configurarlo y no nos aceptaba y decia que era un coamndo inavlido.
+Al momento de realizar la configuración de IPSec tuvimos muchos inconvenientes, ya que al indagar al respecto de como lograr configurar dicho protocolo no nos funcionaba esto lo pueden apreciar en la siguiente imagen donde se puede apreciar que tratábamos de implementar un comando para configurarlo y no nos aceptaba y decía que era un comando inválido.
 
 ![Desafio LAB 3 Redes](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/93295902/795e9d02-16b8-4c12-a40a-54d2ee4d78ee)
 
-Ademas del desafio previamente mencionado el iniciar con la topologia de red del laboratorio anterior sin estra totalemnte cofigurada de la manera adecuada ya que no lo logramos hacer en la entrega pasada nos paso factura en gasto de timepo ya que teniamos que revisar que configuraciones estaban mal o no funcionaban y que faltaba patra asi poder dar inicio con las configuraciones y peticiones de este nuevo laboratorio por lo que nos dificulto bastante el poder dar solucion a este tercer laboratorio.
+Además del desafío previamente mencionado el iniciar con la topología de red del laboratorio anterior sin estar totalmente configurada de la manera adecuada, ya que no lo logramos hacer en la entrega pasada nos pasó factura en gasto de timepo, ya que teníamos que revisar que configuraciones estaban mal o no funcionaban y que faltaba para así poder dar inicio con las configuraciones y peticiones de este nuevo laboratorio por lo que nos dificultó bastante el poder dar solución a este tercer laboratorio.
 
 
 # Acta de Reunión
 
+‌5 de mayo 2023: Se reunieron Juan Esteban Y Juan Sebastián para revisar el trabajo y plantear el trabajo, donde decidimos trabajar de manera independiente para poder encontrar las fallas y faltas en las configuraciones del laboratorio anterior.
 
-‌5 de mayo 2023: Se reunieron Juan Esteban Y Juan Sebastian para revisar el trabajo y plantear el trabajo, donde decidimos trabajar de manera independiente para poder encontrar las fallas y faltas en las configuraciones del laboratorio anterior.
+7 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para avisar y poder comenzar a dar solución a las diferentes configuraciones en las que teníamos las respectivas fallas o problemas.
 
-7 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para avisar y poder comenzar a dar solucion a las disferentes configuraciones en las que teniamos las respectivas fallas o problemas.
+8 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para dar inicio a lo pedido con respecto al laboratorio 3 ya teniendo solucionado los problemas de configuración de laboratorio pasado.
 
-8 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para dar inicio a lo pedido con respecto al laboratorio 3 ya teniendo solucionado los problemas de configuracion de laboratorio pasado.
+12 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para tratar de solucionar un problema que se nos generó al tratar de configurar el protocolo de red IPSec.
 
-12 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para tratar de solucionar un problema que se nos genero al tratar de configurar el protocolo de red IPSec.
+13 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para realizar el video y su respectiva wiki e igualmente dar solución al problema con IPSec.
 
-13 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para realizar el video y su respectiva wiki e igualmente dar solucion al problema con IPSec.
 
 ## Roles ##
 

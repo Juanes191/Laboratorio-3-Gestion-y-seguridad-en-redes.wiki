@@ -161,7 +161,7 @@ De igual forma, se implemento Tunneling (o encapsulación), la cual es una técn
 
 # Conclusiones
 
-
+Esta última práctica de laboratorio del semestre nos dio la oportunidad de poder poner en práctica los nuevos conceptos aprendidos estas últimas clases del corte donde vimos temas de protocolos de red más aplicados a temas de seguridad y en este laboratorio pusimos en práctica temas relacionados como lo es el uso del protocolo SNMP, uso de ACLs uso de IPSec e igualmente otros protocolos de red para la comunicación dentro de la topología de red los cuales tuvimos presente en el laboratorio pasado dentro de los cuales estaban EIGRP, OSPF y TCP. Además de que al estar en uso constante de los distintos dispositivos de red que ofrece Cisco y que debíamos implementar en este laboratorio género que reforzáramos nuestras habilidades con respecto al uso y configuración de estos mismos.
 
 
 

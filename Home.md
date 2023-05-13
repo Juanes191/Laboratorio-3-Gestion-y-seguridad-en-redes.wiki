@@ -215,8 +215,8 @@ Además del desafío previamente mencionado el iniciar con la topología de red 
 
 ## Roles ##
 
-### **Juan Esteban Villalobos Clavijo:** Documento Packet Tracer Wiki
-### **Juan Sebastian Viracacha Suarez:** Documento Packet Tracer Video
+### **Juan Esteban Villalobos Clavijo:** Documento Packet Tracer-Wiki
+### **Juan Sebastian Viracacha Suarez:** Documento Packet Tracer-Video
 
 
 # Referencias

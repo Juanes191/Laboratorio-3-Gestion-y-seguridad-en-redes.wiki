@@ -155,6 +155,7 @@ En el momento que reemplaza la opción Get por Set y oprima el botón GO le apar
 ![image](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/94433515/f5e0f2de-acd7-4785-a77b-cd2665ecb6e7)
 
 Tendrá la opción de modificar o "Setear" la información, cuando oprima Ok y GO, la información se guardará para finalmente guardar la información realizando los cambios como se ve en pantalla:
+
 ![image](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/94433515/d158d4be-fbc2-42d0-b6ca-8b4176e9e676)
 
 

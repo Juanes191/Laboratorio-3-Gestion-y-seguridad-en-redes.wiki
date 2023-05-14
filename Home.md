@@ -4,7 +4,7 @@ Welcome to the Laboratorio 3 Wiki!
 
 ## ARCHIVO 
 
-[SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/g/personal/juanvirsu_unisabana_edu_co/ESLBejdZqzFGkFdC2abhFqQBxk6ea2VNTAY_nMzB_RKPqg?e=1UV8JG)
+[SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/r/personal/juanvirsu_unisabana_edu_co/Documents/Lab%20III%20Redes(Juan%20Esteban%20V%20_%20Juan%20Sebastian%20V).pkt?csf=1&web=1&e=MY728K)
 
 ## VIDEO 
 [VIDEO SOLUCIÓN](https://youtu.be/yx4aH-78In4)

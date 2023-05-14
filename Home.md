@@ -144,12 +144,18 @@ Se ejecuta unas cuantas veces y lo que hace es más mandar paquete dentro de la 
 Se selecciona un PC que haga parte de una VLAN que tenga permisos y abren la pestaña MIB Browser, donde le mostraran la siguiente pantalla:
 ![image](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/94433515/6a31557f-d216-4dee-98fa-f2dfca67170e)
 Allí le aparecerá los dispositivos los cuales tiene acceso, cuando seleccione uno de ellos y presione el botón "GO" con la opción de operación Get, mostrará lo siguiente:
-
-SET:
-En el momento que reemplaza la opción Get por Set y oprima el botón GO le aparecerá la siguiente pestaña:
-![image](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/94433515/d158d4be-fbc2-42d0-b6ca-8b4176e9e676)
-Tendrá la opción de modificar o "Setear" la información, cuando oprima Ok y GO, la información se guardará para finalmente guardar la información realizando los cambios como se ve en pantalla:
 ![image](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/94433515/9f5a62e7-90ac-4cae-8c5d-9dbeed6d63a0)
+
+
+### SET:
+
+
+En el momento que reemplaza la opción Get por Set y oprima el botón GO le aparecerá la siguiente pestaña:
+
+![image](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/94433515/d158d4be-fbc2-42d0-b6ca-8b4176e9e676)
+
+Tendrá la opción de modificar o "Setear" la información, cuando oprima Ok y GO, la información se guardará para finalmente guardar la información realizando los cambios como se ve en pantalla:
+
 ![image](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/94433515/f5e0f2de-acd7-4785-a77b-cd2665ecb6e7)
 
 ![image](https://github.com/Juanes191/Laboratorio-3-Gestion-y-seguridad-en-redes/assets/94433515/5103d0bb-023b-400a-a483-16ea2798f353)

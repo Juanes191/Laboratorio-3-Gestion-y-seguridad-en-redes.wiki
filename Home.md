@@ -7,8 +7,7 @@ Welcome to the Laboratorio 3 Wiki!
 [SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/g/personal/juanvirsu_unisabana_edu_co/ESLBejdZqzFGkFdC2abhFqQBxk6ea2VNTAY_nMzB_RKPqg?e=1UV8JG)
 
 ## VIDEO 
-[VIDEO SOLUCIÓN](https://unisabanaedu-my.sharepoint.com/:f:/g/personal/juanvirsu_unisabana_edu_co/EthAaqBEJDBIqWPi3CBlFlYBbfZOaPPXeV9PIZ6NWCJp6w?e=sKHrIg)
-
+[VIDEO SOLUCIÓN](https://youtu.be/yx4aH-78In4)
 
 # Procedimiento
 
